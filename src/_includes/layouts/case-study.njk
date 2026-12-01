@@ -1,0 +1,41 @@
+---
+layout: layouts/base.njk
+jsonLd: article
+articleType: Article
+sectionName: Work
+sectionUrl: /work/
+ogType: article
+image: /og-image.png
+---
+<section class="file-strip">
+  <div class="file-strip__inner">
+    <div>
+      <p class="file-breadcrumb"><a href="/">Home</a> / <a href="/work/">Work</a> / {{ title }}</p>
+      <span class="annotation">{{ eyebrow }}</span>
+      <h1 class="file-title">{{ title }}</h1>
+    </div>
+    <div class="file-meta">
+      <div class="file-meta__item"><span class="annotation">Client</span><strong>{{ client }}</strong></div>
+      <div class="file-meta__item"><span class="annotation">Role</span><strong>{{ role }}</strong></div>
+      <div class="file-meta__item"><span class="annotation">Period</span><strong>{{ period }}</strong></div>
+    </div>
+  </div>
+</section>
+
+<article class="prose">
+  <p class="dek">{{ dek }}</p>
+
+  {{ content | safe }}
+
+  <div class="author-bio-card">
+    <img src="/navin-kumar.jpg" alt="{{ profile.name }}" width="52" height="52" loading="lazy">
+    <div>
+      <p class="author-name">{{ profile.name }}</p>
+      <p class="author-desc">{{ profile.jobTitle }} with {{ profile.yearsLabel }} years shipping SaaS platforms, Ruby on Rails APIs, microservices, and LLM/RAG AI integrations on AWS. Currently {{ profile.experience[0].title }} at {{ profile.currentEmployer.name }}, open to full-time roles. <a href="/#contact">Get in touch</a> or see the <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener">full engineering portfolio</a>.</p>
+    </div>
+  </div>
+</article>
+
+{% if related and related.length %}
+<p class="file-breadcrumb more-case-studies">More case studies: {% for r in related %}<a href="/work/{{ r.slug }}.html">{{ r.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+{% endif %}

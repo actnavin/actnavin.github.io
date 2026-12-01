@@ -1,0 +1,35 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<div class="site-nav" role="navigation" aria-label="Primary navigation">
+  <div class="site-nav__inner">
+    <a class="logo" href="/" aria-label="{{ profile.name }} — {{ profile.jobTitle }}">
+      <span class="logo__mark" aria-hidden="true">N<em>.</em></span>
+      <span class="logo__tag">FILE 2026-NK</span>
+    </a>
+    <ul class="nav-list" id="navList" role="list">
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#experience">Experience</a></li>
+      <li><a href="/#skills">Skills</a></li>
+      <li><a href="/work/">Work</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact">Hire Me</a></li>
+      <li><a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener me" class="nav-ext">{{ profile.siblingSite.label }} ↗</a></li>
+    </ul>
+    <a href="mailto:{{ profile.email }}" class="nav-cta" aria-label="Email {{ profile.name }}">Hire Me →</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="/#about" onclick="closeDrawer()">About</a>
+  <a href="/#experience" onclick="closeDrawer()">Experience</a>
+  <a href="/#skills" onclick="closeDrawer()">Skills</a>
+  <a href="/work/" onclick="closeDrawer()">Work</a>
+  <a href="/blog/" onclick="closeDrawer()">Blog</a>
+  <a href="/#faq" onclick="closeDrawer()">FAQ</a>
+  <a href="/#contact" onclick="closeDrawer()">Hire Me</a>
+  <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener me" class="drawer__ext">{{ profile.siblingSite.label }} ↗</a>
+</nav>

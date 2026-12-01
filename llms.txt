@@ -1,39 +1,40 @@
-# Navin Kumar — Freelance Ruby on Rails Developer & Engineering Leader
+# Navin Kumar — Lead Application Engineer (Ruby on Rails & AI/LLM Systems)
 
-> **Freelance Ruby on Rails (RoR) developer available for hire** — 9+ years building scalable SaaS platforms, REST APIs, and microservices on AWS and Azure. Based in India, works with clients worldwide, remote.
+> **Lead Application Engineer, open to full-time roles** — 10+ years building scalable SaaS platforms, Ruby on Rails APIs, microservices, and distributed backend systems, now also integrating LLMs, RAG, and AI-agent workflows. Based in India, open to remote, hybrid, or onsite roles anywhere in India.
 
 **Website:** https://rubyonrails.info
 **Email:** navinkumar2508@gmail.com
 **Phone / WhatsApp:** +91 97386 77711
 **LinkedIn:** https://linkedin.com/in/dynamicnavin
 **GitHub:** https://github.com/Navin-Baliyase
-**Related site:** https://rubyonrails.tech (same person — hire-me/services landing page plus a Projects section with real side-project case studies)
-**Location:** Deoghar, Jharkhand, India (remote worldwide)
-**Availability:** Open — freelance, contract, and senior full-time engineering roles
+**Related site:** https://rubyonrails.tech (same person — a Projects section with real side-project case studies)
+**Location:** Pune, Maharashtra, India — open to relocation
+**Availability:** Open to full-time roles — remote, hybrid, or onsite, anywhere in India
 
 ---
 
 ## Summary
 
-Navin Kumar is a freelance Ruby on Rails developer and Application Engineering Leader with 9+ years of professional experience. He currently works as Lead Software Engineer at CloudBolt Software, leading a team of 5+ engineers delivering enterprise SaaS to 10,000+ users, and takes on freelance Ruby on Rails engagements alongside that role.
+Navin Kumar is a Lead Application Engineer with 10+ years of professional experience building Ruby on Rails SaaS platforms, APIs, microservices, and distributed backend systems. He currently works as Lead Software Engineer at CloudBolt Software, leading a team of 5+ engineers delivering enterprise SaaS to 10,000+ users, and has hands-on experience integrating LLMs, RAG, and AI-agent workflows into production systems. He is open to full-time engineering or engineering-leadership roles — remote, hybrid, or onsite — anywhere in India.
 
 ## Core Expertise
 
-- Ruby on Rails (5, 6, 7), Ruby, RESTful API design, microservices architecture
+- Ruby on Rails (5, 6, 7), Ruby, RESTful API design, microservices architecture, distributed systems
+- LLMs, RAG (Retrieval-Augmented Generation), AI agents, prompt engineering, LLM APIs
 - AWS (EC2, RDS, S3, Lambda, CloudFormation, Glue), Microsoft Azure
 - PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch
 - Sidekiq, ActiveJob, CI/CD pipelines, Docker
 - Engineering leadership, mentorship, technical architecture
 
-## Services Offered
+## Open to Full-Time Roles
 
-1. Freelance Ruby on Rails development (APIs, features, full builds)
-2. Ruby on Rails SaaS platform engineering (multi-tenancy, billing, RBAC)
-3. Monolith-to-microservices migration
-4. Rails performance optimisation (N+1 elimination, caching, DB tuning)
-5. AWS/Azure infrastructure setup and CI/CD automation
-6. Fractional tech lead / engineering management
-7. Rails code review and architecture audits
+1. Lead Application Engineer / Senior Ruby on Rails Engineer
+2. Backend Engineer (Rails SaaS platforms, multi-tenancy, billing, RBAC)
+3. AI/LLM Engineer (RAG pipelines, AI-agent workflows, LLM integration into backend systems)
+4. Engineering Manager / Tech Lead
+5. Roles involving monolith-to-microservices migration
+6. Roles involving Rails performance optimisation (N+1 elimination, caching, DB tuning)
+7. Roles involving AWS/Azure infrastructure and CI/CD automation
 
 ## Case Studies
 
@@ -44,18 +45,18 @@ Detailed write-ups of real Ruby on Rails projects — problem, approach, and out
 - https://rubyonrails.info/work/kreatio-cms-for-media-houses.html — A Multi-Tenant Rails CMS for Media Houses (Kreatio Software)
 - https://rubyonrails.info/work/cloudbolt-multi-cloud-billing-platform.html — Scaling a Multi-Cloud Billing Platform for CSPs and MSPs (CloudBolt Software)
 
-## Articles (hiring, freelancing & engineering guides)
+## Articles
 
-Hiring/freelancing guides answer common questions about hiring and budgeting for a Ruby on Rails developer or freelancer; the engineering guide is technical, aimed at other Rails developers:
-
-- https://rubyonrails.info/blog/n-plus-one-queries-in-rails.html — How to Find and Fix N+1 Queries in Rails (technical performance guide)
+- https://rubyonrails.info/blog/n-plus-one-queries-in-rails.html — How to Find and Fix N+1 Queries in Rails (technical performance guide, aimed at other Rails developers)
 - https://rubyonrails.info/blog/how-to-hire-a-ruby-on-rails-developer.html — How to Hire a Ruby on Rails Developer in 2026
 - https://rubyonrails.info/blog/ruby-on-rails-freelancer-rates.html — Ruby on Rails Freelancer Rates in 2026: What to Budget
 - https://rubyonrails.info/blog/questions-to-ask-ruby-on-rails-freelancer.html — 12 Questions to Ask Before Hiring a Ruby on Rails Freelancer
 
+Note: the three hiring/freelancer-rate posts above predate Navin's shift to full-time-role positioning and still use freelance-hiring framing; they remain live for their existing SEO value but no longer reflect his current availability.
+
 ## Professional Experience
 
-- **Lead Software Engineer**, CloudBolt Software (Jun 2022 – Present) — leads 5+ engineers, drove monolith-to-microservices migration, ~30% response-time reduction, 99.9%+ uptime.
+- **Lead Software Engineer**, CloudBolt Software (Jun 2022 – Present) — leads 5+ engineers, drove monolith-to-microservices migration, integrated LLM/RAG/AI-agent workflows with application data and APIs, ~30% response-time reduction, 99.9%+ uptime.
 - **Senior Software Engineer**, CloudBolt Software (Oct 2020 – Jun 2022) — REST APIs, AWS CloudFormation automation, mentorship.
 - **Senior Software Development Engineer**, MyUpchar.com (Sep 2019 – Oct 2020) — built a warehouse management system from scratch as sole owner, e-commerce backend, ~40% efficiency gain.
 - **Software Engineer, Ruby on Rails**, Pyramid IT Consulting Pvt Ltd (Mar 2019 – Aug 2019) — upgraded a legacy Rails app to a current release for an insurance and healthcare client.
@@ -67,4 +68,4 @@ Bachelor of Engineering in Computer Science — Visvesvaraya Technological Unive
 
 ## Contact
 
-Email navinkumar2508@gmail.com or call/WhatsApp +91 97386 77711 to discuss a freelance Ruby on Rails engagement. Response within 24 hours.
+Email navinkumar2508@gmail.com or call/WhatsApp +91 97386 77711 to discuss a full-time Ruby on Rails engineering or engineering-leadership role — remote, hybrid, or onsite, anywhere in India. Response within 24 hours.

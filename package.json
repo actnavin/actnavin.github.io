@@ -1,0 +1,27 @@
+{
+  "name": "actnavin.github.io",
+  "version": "1.0.0",
+  "description": "Navin Kumar — Lead Application Engineer. Eleventy-built portfolio + blog.",
+  "main": "index.js",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/actnavin/actnavin.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/actnavin/actnavin.github.io/issues"
+  },
+  "homepage": "https://github.com/actnavin/actnavin.github.io#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-rss": "^3.1.0"
+  }
+}
