@@ -13,10 +13,8 @@ faq:
   - q: "Should I pay a Ruby on Rails developer hourly, fixed-price, retainer, or salary?"
     a: "Fixed-price works for a tightly scoped, well-defined deliverable. Hourly suits exploratory work, bug fixes, or anything where scope may shift. A monthly retainer fits ongoing part-time coverage. Salary (plus benefits and, often, equity) fits a role where Rails is core to the product long-term and you want sustained ownership rather than project-based delivery."
 related:
-  - slug: how-to-hire-a-ruby-on-rails-developer
-    label: "How to hire a Ruby on Rails developer"
-  - slug: questions-to-ask-ruby-on-rails-freelancer
-    label: "12 questions to ask before hiring"
+  - how-to-hire-a-ruby-on-rails-developer
+  - questions-to-ask-ruby-on-rails-freelancer
 ---
 **Short answer:** for full-time roles, expect roughly ₹6–12 LPA (junior) to ₹22–45 LPA+ (senior/lead) in India, or $120k–190k+ for a senior remote Rails role in the US. For contract work, expect roughly $20–45/hr (junior) to $70–150+/hr (senior), with region, specialization, and engagement length shifting the number in either direction. These are general ranges, not a quote — always check current listings for your specific scope and location.
 

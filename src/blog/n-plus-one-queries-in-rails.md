@@ -13,8 +13,7 @@ faq:
   - q: "Can N+1 queries happen in an API that uses a serializer?"
     a: "Yes, and it's one of the most common places they hide. If a serializer (ActiveModel::Serializer, jbuilder, or a custom hash builder) calls an association method for every record in a collection, and the controller only loaded the top-level records without eager loading, you get exactly one query per record on top of the original query."
 related:
-  - slug: how-to-hire-a-ruby-on-rails-developer
-    label: "How to hire a Ruby on Rails developer"
+  - how-to-hire-a-ruby-on-rails-developer
 ---
 **Short answer:** an N+1 query happens when loading N records triggers one extra query per record instead of one query total. Fix it by eager loading the association with `includes`, `preload`, or `eager_load` — but always confirm the fix with an actual query count, since eager loading code that doesn't match how the association is really accessed silently does nothing.
 

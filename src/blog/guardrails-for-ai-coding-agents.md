@@ -14,10 +14,8 @@ faq:
   - q: "What's the minimum guardrail setup for a team just starting with AI coding agents?"
     a: "A CI pipeline that already fails the build on a failing test, no agent access to secrets or production systems, a required human reviewer on every pull request, and one shared instructions file describing your conventions. Add query-count assertions, security scanners, and scoped file permissions on top of that baseline."
 related:
-  - slug: human-guided-coding
-    label: "You call it AI-assisted coding, I call it human-guided coding"
-  - slug: n-plus-one-queries-in-rails
-    label: "How to find and fix N+1 queries in Rails"
+  - human-guided-coding
+  - n-plus-one-queries-in-rails
 ---
 **Short answer:** a guardrail is anything that catches a mistake regardless of what an AI agent reports about its own work. The useful ones split into four layers — scope (what it can touch), process (how a change lands), automated checks (what CI verifies without being asked), and shared knowledge (what it already knows about your codebase) — and no single layer substitutes for the others.
 
@@ -58,7 +56,7 @@ This is the practical half of [human-guided coding](/blog/human-guided-coding/):
   </li>
 </ul>
 
-## 1. Scope guardrails: what it can touch
+## Scope guardrails: what it can touch
 
 - No access to `.env`, credentials, or secrets managers.
 - No direct connection to a production database — staging or a sandbox only, with migrations reviewed separately.
@@ -67,14 +65,14 @@ This is the practical half of [human-guided coding](/blog/human-guided-coding/):
 
 The pattern underneath all four: the agent should be able to break the sandbox it's working in, and only the sandbox it's working in.
 
-## 2. Process guardrails: how a change lands
+## Process guardrails: how a change lands
 
 - Required pull request, required human reviewer — no self-merge, agent or otherwise.
 - Small diffs by default, carried over from the planning phase: a reviewer should be able to read the whole thing in one sitting.
 - A fixed task scope stated up front, so "while I was in there, I also refactored X" doesn't silently expand the blast radius.
 - Branch protection rules that apply identically whether the commit author is a person or an agent.
 
-## 3. Automated guardrails: what's checked by machine, not memory
+## Automated guardrails: what's checked by machine, not memory
 
 This is the layer that matters most, because it doesn't depend on anyone remembering to check. "I added `includes`" is a claim; a CI job that fails when a page's [query count](/blog/n-plus-one-queries-in-rails/) regresses is a guarantee.
 
@@ -88,7 +86,7 @@ This is the layer that matters most, because it doesn't depend on anyone remembe
 
 None of these need the agent to self-report honestly. They run the same way regardless of who — or what — opened the pull request.
 
-## 4. Knowledge guardrails: what it already knows
+## Knowledge guardrails: what it already knows
 
 The shared instruction files from the planning phase — `AI_GUIDELINES.md`, `ARCHITECTURE.md`, `CODING_STANDARDS.md` — are a guardrail too, just a softer one. They reduce how often the agent needs correcting in review by giving it the same context a new hire would get on day one. They don't replace the automated checks; they just mean fewer pull requests get bounced for avoidable reasons.
 

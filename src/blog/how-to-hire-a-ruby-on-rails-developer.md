@@ -13,10 +13,8 @@ faq:
   - q: "What is the best way to test a Ruby on Rails developer's skill before hiring?"
     a: "A small, paid trial task on your actual codebase (or a realistic sample repo) beats a whiteboard quiz. Ask them to fix a real bug, add a small feature, or review a pull request and explain their reasoning. Their handling of N+1 queries, test coverage, and commit hygiene tells you more than a resume."
 related:
-  - slug: n-plus-one-queries-in-rails
-    label: "How to find and fix N+1 queries in Rails"
-  - slug: questions-to-ask-ruby-on-rails-freelancer
-    label: "12 questions to ask before hiring"
+  - n-plus-one-queries-in-rails
+  - questions-to-ask-ruby-on-rails-freelancer
 ---
 **Short answer:** decide what kind of engagement you need first (contract, agency, or full-time), then vet for Rails-specific judgment — not just framework familiarity — using a small paid trial task before you sign anything longer.
 

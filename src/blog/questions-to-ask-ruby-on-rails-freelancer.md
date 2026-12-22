@@ -6,10 +6,8 @@ description: "Twelve concrete screening questions — technical, process, and bu
 date: 2026-08-05
 readTime: "7 min read"
 related:
-  - slug: how-to-hire-a-ruby-on-rails-developer
-    label: "How to hire a Ruby on Rails developer"
-  - slug: ruby-on-rails-freelancer-rates
-    label: "Ruby on Rails developer compensation"
+  - how-to-hire-a-ruby-on-rails-developer
+  - ruby-on-rails-freelancer-rates
 ---
 **Short answer:** ask about specific past decisions, not general knowledge — "walk me through a time you..." beats "do you know...". Below are four questions each on technical depth, process, and team fit.
 

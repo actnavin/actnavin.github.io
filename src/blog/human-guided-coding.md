@@ -14,10 +14,8 @@ faq:
   - q: "How do you stop an AI coding agent from introducing inconsistent patterns?"
     a: "Give it the same context a new team member would need: shared instruction files in the repo (architecture notes, coding standards, testing conventions) and explicit direction to find and follow existing implementations rather than inventing new abstractions. Review for pattern consistency during the review phase, not just correctness."
 related:
-  - slug: guardrails-for-ai-coding-agents
-    label: "Guardrails for AI coding agents: a practical checklist"
-  - slug: how-to-hire-a-ruby-on-rails-developer
-    label: "How to hire a Ruby on Rails developer"
+  - guardrails-for-ai-coding-agents
+  - how-to-hire-a-ruby-on-rails-developer
 ---
 **Short answer:** AI can write code, but writing code was never the hardest part of software engineering — understanding the problem, choosing the right approach, and verifying the result always mattered more. Structure AI-assisted work around three phases, PLAN → IMPLEMENT → REVIEW, and let ownership shift by phase: humans lead planning and review, AI leads implementation.
 
@@ -46,7 +44,7 @@ With AI coding agents becoming genuinely capable, developers can now delegate a 
   <figcaption>The human-guided development loop — ownership shifts by phase, AI participates in all three.</figcaption>
 </figure>
 
-## 1. Plan: humans define the direction
+## Plan: humans define the direction
 
 This is the most important phase, and it should stay human-led. AI is excellent at generating solutions — but generating a solution and choosing the right one are different skills.
 
@@ -79,7 +77,7 @@ For a Rails app, that might cover service object conventions, ActiveRecord query
 
 > **Rule of thumb:** before any code changes happen, the plan should already name what gets reused, what gets touched, and what "done" looks like. If you can't answer those three, you're not ready to hand the task to AI yet.
 
-## 2. Implement: let AI do the heavy lifting
+## Implement: let AI do the heavy lifting
 
 Once the plan is clear, this is where AI earns its keep. Given a clear plan, it can generate application code, implement APIs and business logic, write migrations, generate tests, refactor, fix bugs, and write documentation. The line that matters: delegating implementation isn't the same as blindly accepting what comes back.
 
@@ -93,7 +91,7 @@ Once the plan is clear, this is where AI earns its keep. Given a clear plan, it 
 
 Don't ask for "the entire subscription management module." Ask for subscription creation, then renewal, then payment-failure handling, then cancellation, then the tests for each. Smaller tasks are what keep the review phase honest — a 40-line diff gets read properly; a 2,000-line one gets rubber-stamped.
 
-## 3. Review: humans own the quality
+## Review: humans own the quality
 
 AI can review code, catch bugs, and suggest improvements. But AI reviewing AI-generated code doesn't automatically guarantee quality — a developer should never raise a PR containing code they can't explain or defend.
 

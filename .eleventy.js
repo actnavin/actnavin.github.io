@@ -34,6 +34,34 @@ module.exports = function (eleventyConfig) {
     return d.toLocaleDateString("en-US", { year: "numeric", month: "short" });
   });
 
+  // Blog post table of contents: both filters derive the same id from the
+  // same heading text, so they always agree without a separate HTML pass.
+  const slugify = (text) =>
+    text
+      .replace(/<[^>]+>/g, "")
+      .toLowerCase()
+      .trim()
+      .replace(/[^a-z0-9\s-]/g, "")
+      .replace(/\s+/g, "-")
+      .replace(/-+/g, "-");
+
+  eleventyConfig.addFilter("toc", (html) => {
+    if (!html) return [];
+    return [...html.matchAll(/<h2[^>]*>(.*?)<\/h2>/gs)].map((m) => {
+      const text = m[1].replace(/<[^>]+>/g, "").trim();
+      return { text, slug: slugify(text) };
+    });
+  });
+
+  eleventyConfig.addFilter("addHeadingIds", (html) => {
+    if (!html) return html;
+    return html.replace(/<(h2|h3)([^>]*)>(.*?)<\/\1>/gs, (full, tag, attrs, inner) => {
+      if (/\sid=/.test(attrs)) return full;
+      const text = inner.replace(/<[^>]+>/g, "").trim();
+      return `<${tag}${attrs} id="${slugify(text)}">${inner}</${tag}>`;
+    });
+  });
+
   eleventyConfig.addCollection("blog", (api) =>
     api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date)
   );

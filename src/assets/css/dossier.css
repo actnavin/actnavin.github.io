@@ -402,6 +402,47 @@ h1 .stroke { -webkit-text-stroke: 1.5px var(--ink); color: transparent; display:
 .more-case-studies { max-width: 760px; margin: 0 auto 60px; padding: 0 var(--px); }
 .more-case-studies a { color: var(--annotation); }
 
+/* ── blog post: reading progress bar ── */
+.read-progress { position: fixed; top: 64px; left: 0; height: 3px; width: 0%; background: var(--amber); z-index: 490; }
+
+/* ── blog post: two-column layout (article + sticky TOC/share rail) ── */
+.post-layout { max-width: 1120px; margin: 0 auto; padding: 0 var(--px); display: grid; grid-template-columns: 1fr 240px; gap: 72px; }
+.post-layout .prose { max-width: 760px; margin: 0; padding: var(--spy) 0 60px; }
+
+/* ledger-style auto-numbered section headings, e.g. "01  Plan: humans define the direction" */
+.post-layout .prose { counter-reset: section; }
+.post-layout .prose h2 { counter-increment: section; display: flex; align-items: baseline; gap: 18px; }
+.post-layout .prose h2::before {
+  content: counter(section, decimal-leading-zero);
+  font-family: var(--serif); font-size: clamp(26px,3.6vw,38px); font-weight: 900;
+  -webkit-text-stroke: 1px var(--border); color: transparent; flex-shrink: 0; line-height: 1;
+}
+
+.post-rail { padding-top: var(--spy); }
+.post-rail__sticky { position: sticky; top: 90px; display: flex; flex-direction: column; gap: 36px; max-height: calc(100vh - 120px); overflow-y: auto; }
+.post-toc ul { list-style: none; border-left: 2px solid var(--border); }
+.post-toc a { display: block; padding: 7px 0 7px 16px; margin-left: -2px; border-left: 2px solid transparent; font-family: var(--mono); font-size: 12px; line-height: 1.45; color: var(--mid); text-decoration: none; transition: color .2s, border-color .2s; }
+.post-toc a:hover { color: var(--ink); }
+.post-toc a.active { color: var(--amber); border-left-color: var(--amber); }
+
+.post-share .annotation { margin-bottom: 14px; }
+.post-share__row { display: flex; flex-wrap: wrap; gap: 8px; }
+.post-share__row a, .post-share__row button {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase;
+  border: 1px solid var(--border); background: var(--card); color: var(--mid);
+  padding: 8px 12px; border-radius: 2px; cursor: pointer; text-decoration: none; transition: all .2s;
+}
+.post-share__row a:hover, .post-share__row button:hover { border-color: var(--ink); color: var(--ink); }
+
+/* FAQ, rendered inside the post body from its frontmatter */
+.faq-section { margin: 56px 0 8px; }
+.faq-section > .annotation { margin-bottom: 20px; }
+
+/* "Read next" related posts, reusing the .index-card component from /blog/ */
+.read-next { border-top: 2px solid var(--ink); padding: var(--spy) 0; }
+.read-next__inner { max-width: 1320px; margin: 0 auto; padding: 0 var(--px); }
+.read-next .annotation { margin-bottom: 28px; }
+
 /* list pages: /work/ and /blog/ */
 .index-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; }
 .index-card { display: block; text-decoration: none; color: var(--ink); border: 1px solid var(--border); margin: -1px 0 0 -1px; padding: clamp(28px,4vw,40px); background: var(--card); transition: background .2s; }
@@ -417,6 +458,8 @@ h1 .stroke { -webkit-text-stroke: 1.5px var(--ink); color: transparent; display:
   .hero-right { border-top: 1px solid var(--border); }
   .about-layout, .edu-layout, .contact-layout { grid-template-columns: 1fr; }
   .index-grid { grid-template-columns: 1fr; }
+  .post-layout { grid-template-columns: 1fr; }
+  .post-rail { display: none; }
 }
 @media (max-width: 768px) {
   .nav-list, .nav-cta { display: none; }

@@ -6,7 +6,10 @@ sectionName: Blog
 sectionUrl: /blog/
 ogType: article
 image: /og-image.png
+bodyClass: post-page
 ---
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
+
 <section class="file-strip">
   <div class="file-strip__inner">
     <div>
@@ -22,20 +25,79 @@ image: /og-image.png
   </div>
 </section>
 
-<article class="prose">
-  <p class="dek">{{ dek }}</p>
+{% set tocItems = content | toc %}
+<div class="post-layout">
+  <article class="prose">
+    <p class="dek">{{ dek }}</p>
 
-  {{ content | safe }}
+    {{ content | addHeadingIds | safe }}
 
-  <div class="author-bio-card">
-    <img src="/navin-kumar.jpg" alt="{{ profile.name }}" width="52" height="52" loading="lazy">
-    <div>
-      <p class="author-name">{{ profile.name }}</p>
-      <p class="author-desc">{{ profile.jobTitle }} with {{ profile.yearsLabel }} years shipping SaaS platforms, Ruby on Rails APIs, microservices, and LLM/RAG AI integrations on AWS. Currently {{ profile.experience[0].title }} at {{ profile.currentEmployer.name }}, open to full-time roles. <a href="/#contact">Get in touch</a> or see the <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener">full engineering portfolio</a>.</p>
+    {% if faq and faq.length %}
+    <div class="faq-section">
+      <p class="annotation">Frequently Asked</p>
+      <div class="faq-list">
+        {% for item in faq %}
+        <div class="faq-item">
+          <p class="faq-q" tabindex="0">{{ item.q }}</p>
+          <div class="faq-a"><p>{{ item.a }}</p></div>
+        </div>
+        {% endfor %}
+      </div>
     </div>
-  </div>
-</article>
+    {% endif %}
+
+    <div class="author-bio-card">
+      <img src="/navin-kumar.jpg" alt="{{ profile.name }}" width="52" height="52" loading="lazy">
+      <div>
+        <p class="author-name">{{ profile.name }}</p>
+        <p class="author-desc">{{ profile.jobTitle }} with {{ profile.yearsLabel }} years shipping SaaS platforms, Ruby on Rails APIs, microservices, and LLM/RAG AI integrations on AWS. Currently {{ profile.experience[0].title }} at {{ profile.currentEmployer.name }}, open to full-time roles. <a href="/#contact">Get in touch</a> or see the <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener">full engineering portfolio</a>.</p>
+      </div>
+    </div>
+  </article>
+
+  <aside class="post-rail">
+    <div class="post-rail__sticky">
+      {% if tocItems.length %}
+      <nav class="post-toc" aria-label="Table of contents">
+        <p class="annotation">On This Page</p>
+        <ul>
+          {% for item in tocItems %}
+          <li><a href="#{{ item.slug }}">{{ item.text }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endif %}
+
+      <div class="post-share">
+        <p class="annotation">Share</p>
+        <div class="post-share__row">
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ site.url }}{{ page.url }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
+          <a href="https://twitter.com/intent/tweet?url={{ site.url }}{{ page.url }}&amp;text={{ title | urlencode }}" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+          <button type="button" data-copy-url aria-label="Copy link to this post">Copy Link</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+</div>
 
 {% if related and related.length %}
-<p class="file-breadcrumb more-case-studies">More: {% for r in related %}<a href="/blog/{{ r.slug }}/">{{ r.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<section class="read-next">
+  <div class="read-next__inner">
+    <p class="annotation">Read Next</p>
+    <div class="index-grid">
+      {% for slug in related %}
+        {% for post in collections.blog %}
+          {% if post.fileSlug == slug %}
+          <a class="index-card" href="{{ post.url }}">
+            <span class="annotation">{{ post.data.eyebrow }}</span>
+            <h3>{{ post.data.title }}</h3>
+            <p>{{ post.data.dek }}</p>
+            <p style="margin-top:14px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--light);">{{ post.data.date | humanDate }} · {{ post.data.readTime }}</p>
+          </a>
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
 {% endif %}
