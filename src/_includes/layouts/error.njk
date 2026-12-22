@@ -1,0 +1,24 @@
+---
+layout: layouts/base.njk
+jsonLd: none
+ogType: website
+noindex: true
+---
+<section class="error-page">
+  <div class="error-page__inner">
+    <p class="annotation error-page__tag">FILE #{{ code }}-ERR</p>
+
+    <div class="error-page__code-wrap">
+      <span class="error-page__code">{{ code }}</span>
+      <span class="error-page__badge">{{ stamp }}</span>
+    </div>
+
+    <h1 class="error-page__title">{{ heading }}</h1>
+    <p class="error-page__blurb">{{ blurb }}</p>
+
+    <div class="error-page__actions">
+      <a href="/" class="btn-solid">← Back to Home</a>
+      <a href="/blog/" class="btn-outline">Read the Blog</a>
+    </div>
+  </div>
+</section>

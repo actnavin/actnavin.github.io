@@ -6,7 +6,7 @@
 <meta name="description" content="{{ pageDescription }}"/>
 {% if keywords %}<meta name="keywords" content="{{ keywords }}"/>{% endif %}
 <meta name="author" content="{{ profile.name }}"/>
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+{% if noindex %}<meta name="robots" content="noindex, nofollow"/>{% else %}<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>{% endif %}
 <meta name="theme-color" content="#0f0d09"/>
 <meta name="geo.region" content="{{ profile.location.geoRegion }}"/>
 <meta name="geo.placename" content="{{ profile.location.display }}"/>

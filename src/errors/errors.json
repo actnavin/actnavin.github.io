@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/error.njk",
+  "permalink": "/{{ page.fileSlug }}.html",
+  "eleventyExcludeFromCollections": true
+}

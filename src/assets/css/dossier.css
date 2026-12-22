@@ -434,3 +434,23 @@ h1 .stroke { -webkit-text-stroke: 1.5px var(--ink); color: transparent; display:
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
 }
+
+/* ── error / status pages (404, 500, etc.) ── */
+.error-page { min-height: calc(100svh - 64px); display: flex; align-items: center; justify-content: center; padding: 70px var(--px); text-align: center; }
+.error-page__inner { max-width: 620px; animation: slideUp .7s ease both; }
+.error-page__tag { display: flex; justify-content: center; margin-bottom: 26px; }
+.error-page__code-wrap { position: relative; display: block; width: fit-content; margin: 0 auto 8px; }
+.error-page__code { font-family: var(--serif); font-size: clamp(110px,22vw,220px); font-weight: 900; line-height: .9; letter-spacing: -4px; -webkit-text-stroke: 2px var(--ink); color: transparent; display: block; }
+.error-page__badge {
+  position: absolute; bottom: 10px; right: -10px; background: var(--paper);
+  border: 2.5px solid var(--stamp); color: var(--stamp); border-radius: 6px;
+  padding: 6px 14px; font-family: var(--mono); font-size: 11px; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; transform: rotate(-7deg);
+  opacity: .9; mix-blend-mode: multiply; white-space: nowrap;
+}
+.error-page__title { font-family: var(--serif); font-size: clamp(26px,3.6vw,38px); font-weight: 700; margin: 20px 0 14px; letter-spacing: -.5px; }
+.error-page__blurb { font-family: var(--sans); font-size: clamp(14px,1.6vw,16px); color: var(--mid); line-height: 1.75; max-width: 440px; margin: 0 auto 36px; }
+.error-page__actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+@media (max-width: 480px) {
+  .error-page__badge { display: flex; justify-content: center; position: static; margin: 14px auto 0; transform: rotate(-4deg); width: fit-content; }
+}
