@@ -1,4 +1,4 @@
 {
   "layout": "layouts/case-study.njk",
-  "permalink": "/work/{{ page.fileSlug }}.html"
+  "permalink": "/work/{{ page.fileSlug }}/"
 }

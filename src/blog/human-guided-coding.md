@@ -100,7 +100,7 @@ AI can review code, catch bugs, and suggest improvements. But AI reviewing AI-ge
 - **Business correctness** — Does it actually solve the original problem? Are edge cases handled?
 - **Architectural consistency** — Does it fit the existing architecture, or quietly duplicate something that already exists?
 - **Code quality** — Readable, efficient queries, consistent error handling, no unnecessary dependencies.
-- **Security and performance** — Correct authorization, no exposed data, no [N+1 queries](/blog/n-plus-one-queries-in-rails.html) or injection risk.
+- **Security and performance** — Correct authorization, no exposed data, no [N+1 queries](/blog/n-plus-one-queries-in-rails/) or injection risk.
 - **Testing** — Do the tests validate real behavior and catch regressions, or just pad a coverage number?
 
 AI still belongs in this phase — as an *additional* reviewer checking a diff against project guidelines, flagging duplication, missing tests, or obvious security issues. One practice worth adopting: ask it to review a diff without touching any files, so review stays independent from implementation. But final approval is a human call.
@@ -128,7 +128,7 @@ We're moving toward a world where writing code is less of a bottleneck. That doe
 
 The shift is from being primarily code writers to being better problem solvers, architects, reviewers, and decision-makers. Let AI handle the repetitive implementation work. Let humans own the thinking, direction, and quality.
 
-It's also exactly the judgment worth screening for when you're hiring. Several of the [questions worth asking a Rails developer](/blog/questions-to-ask-ruby-on-rails-freelancer.html) before you bring them on are really testing this — not syntax recall, but whether they'd plan, delegate, and review the way this post describes.
+It's also exactly the judgment worth screening for when you're hiring. Several of the [questions worth asking a Rails developer](/blog/questions-to-ask-ruby-on-rails-freelancer/) before you bring them on are really testing this — not syntax recall, but whether they'd plan, delegate, and review the way this post describes.
 
 Don't just adopt AI-assisted coding. Build a culture of human-guided development. AI may own the keyboard — humans must own the engineering decisions.
 

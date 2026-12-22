@@ -65,7 +65,7 @@ Then — this is the part people skip — **run a small paid trial task** on rea
 - Can't point to any Rails app they can discuss in detail (even under NDA, they should be able to describe the shape of the problem).
 - Refuses any paid trial task, however small.
 - Vague or evasive answers to "which version of Rails and Ruby have you shipped most recently?"
-- For a contract quote specifically: a rate far below the going range for their claimed seniority — see our [compensation guide](/blog/ruby-on-rails-freelancer-rates.html) for typical bands. Unusually cheap is more often a sign of inexperience or overcommitment than a good deal.
+- For a contract quote specifically: a rate far below the going range for their claimed seniority — see our [compensation guide](/blog/ruby-on-rails-freelancer-rates/) for typical bands. Unusually cheap is more often a sign of inexperience or overcommitment than a good deal.
 
 ## Step 5 — Structure the engagement properly
 

@@ -37,5 +37,5 @@ image: /og-image.png
 </article>
 
 {% if related and related.length %}
-<p class="file-breadcrumb more-case-studies">More case studies: {% for r in related %}<a href="/work/{{ r.slug }}.html">{{ r.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<p class="file-breadcrumb more-case-studies">More case studies: {% for r in related %}<a href="/work/{{ r.slug }}/">{{ r.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 {% endif %}

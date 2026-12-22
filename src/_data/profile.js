@@ -84,7 +84,7 @@ module.exports = {
         "Maintained 99.9%+ system uptime through resilient AWS architecture and monitoring",
         "Aligned engineering roadmap with product and leadership to drive business objectives",
       ],
-      caseStudy: "/work/cloudbolt-multi-cloud-billing-platform.html",
+      caseStudy: "/work/cloudbolt-multi-cloud-billing-platform/",
     },
     {
       company: "CloudBolt Software",
@@ -110,7 +110,7 @@ module.exports = {
         "Improved operational efficiency by ~40% through backend workflow automation in Rails",
         "Reduced API latency and improved service reliability across distributed Rails services",
       ],
-      caseStudy: "/work/myupchar-warehouse-management-system.html",
+      caseStudy: "/work/myupchar-warehouse-management-system/",
     },
     {
       company: "Pyramid IT Consulting Pvt Ltd",
@@ -123,7 +123,7 @@ module.exports = {
         "Modernised background job processing with Sidekiq as part of the migration",
         "Worked directly with client stakeholders to scope and de-risk the upgrade in a compliance-sensitive domain",
       ],
-      caseStudy: "/work/pyramid-rails-upgrade-insurance-healthcare.html",
+      caseStudy: "/work/pyramid-rails-upgrade-insurance-healthcare/",
     },
     {
       company: "Kreatio Software Pvt Ltd",
@@ -136,7 +136,7 @@ module.exports = {
         "Improved test coverage and reduced production defects across Rails codebases",
         "Supported AWS and Azure deployments and performance optimisation initiatives",
       ],
-      caseStudy: "/work/kreatio-cms-for-media-houses.html",
+      caseStudy: "/work/kreatio-cms-for-media-houses/",
     },
   ],
 

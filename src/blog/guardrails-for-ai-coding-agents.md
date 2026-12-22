@@ -21,7 +21,7 @@ related:
 ---
 **Short answer:** a guardrail is anything that catches a mistake regardless of what an AI agent reports about its own work. The useful ones split into four layers — scope (what it can touch), process (how a change lands), automated checks (what CI verifies without being asked), and shared knowledge (what it already knows about your codebase) — and no single layer substitutes for the others.
 
-This is the practical half of [human-guided coding](/blog/human-guided-coding.html): the plan–implement–review loop tells you *who* decides what. Guardrails are *how* you make that split actually hold when the agent is moving fast and nobody's reading every line it touches.
+This is the practical half of [human-guided coding](/blog/human-guided-coding/): the plan–implement–review loop tells you *who* decides what. Guardrails are *how* you make that split actually hold when the agent is moving fast and nobody's reading every line it touches.
 
 <ul class="layer-stack">
   <li class="layer-row layer-row--scope">
@@ -76,7 +76,7 @@ The pattern underneath all four: the agent should be able to break the sandbox i
 
 ## 3. Automated guardrails: what's checked by machine, not memory
 
-This is the layer that matters most, because it doesn't depend on anyone remembering to check. "I added `includes`" is a claim; a CI job that fails when a page's [query count](/blog/n-plus-one-queries-in-rails.html) regresses is a guarantee.
+This is the layer that matters most, because it doesn't depend on anyone remembering to check. "I added `includes`" is a claim; a CI job that fails when a page's [query count](/blog/n-plus-one-queries-in-rails/) regresses is a guarantee.
 
 | Check | Catches |
 |---|---|
@@ -104,7 +104,7 @@ Three different layers, three different failure modes, none of them caught by as
 
 ## What guardrails can't do
 
-Guardrails catch the mechanical stuff — regressions, scope creep, the vulnerability classes a scanner already knows about. They don't tell you whether the cancellation logic actually matches your refund policy, or whether the edge case support keeps escalating is handled. That's still the [review phase](/blog/human-guided-coding.html), and it still needs a human who can explain and defend the change. Guardrails lower how often that human has to catch something. They don't remove the need for them to look.
+Guardrails catch the mechanical stuff — regressions, scope creep, the vulnerability classes a scanner already knows about. They don't tell you whether the cancellation logic actually matches your refund policy, or whether the edge case support keeps escalating is handled. That's still the [review phase](/blog/human-guided-coding/), and it still needs a human who can explain and defend the change. Guardrails lower how often that human has to catch something. They don't remove the need for them to look.
 
 ## Minimum viable guardrails to start with
 

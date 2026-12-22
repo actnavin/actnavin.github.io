@@ -55,7 +55,7 @@ For the same seniority band, both full-time salary and contract rates generally 
 
 Usually not, on either side of the hiring relationship. When a contract quote comes in far below the range for the claimed seniority, the most common explanations are: the developer is newer than the profile suggests, they're stretched across too many concurrent clients to give real attention, or the low rate is a foot-in-the-door that gets renegotiated once you're dependent on them. The cost of fixing rushed or under-reviewed Rails code — especially around data integrity, background jobs, and auth — routinely exceeds whatever was saved on the hourly rate. For a full-time offer, a number significantly below band for the stated seniority is worth asking about directly rather than assuming it's non-negotiable.
 
-The inverse isn't automatically true either: a high rate or salary doesn't guarantee quality. Use the vetting approach in [our hiring guide](/blog/how-to-hire-a-ruby-on-rails-developer.html) — specifically the paid trial task — regardless of the quoted number.
+The inverse isn't automatically true either: a high rate or salary doesn't guarantee quality. Use the vetting approach in [our hiring guide](/blog/how-to-hire-a-ruby-on-rails-developer/) — specifically the paid trial task — regardless of the quoted number.
 
 <div class="cta-box">
   <p>Want a direct conversation about fit and comp for a specific role? <em>I'm open to full-time offers — remote, hybrid, or onsite, anywhere in India.</em></p>

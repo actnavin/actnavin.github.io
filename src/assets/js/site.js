@@ -37,6 +37,33 @@
     });
   }
 
+  // ── In-page section links: scroll without leaving a #hash in the URL ──
+  function jumpToSection(id, behavior) {
+    var el = document.getElementById(id);
+    if (!el) return false;
+    el.scrollIntoView({ behavior: behavior || "smooth", block: "start" });
+    return true;
+  }
+  document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var id = a.getAttribute("href").split("#")[1];
+      if (id && jumpToSection(id)) {
+        e.preventDefault();
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+    });
+  });
+  // Landed here via a /#section link from another page — scroll to it,
+  // then drop the hash so the address bar stays clean.
+  if (location.hash) {
+    var landingId = location.hash.slice(1);
+    window.addEventListener("load", function () {
+      if (jumpToSection(landingId, "auto")) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+    });
+  }
+
   // ── Scroll-reveal (progressive enhancement) ────────────────────────────
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry, i) {

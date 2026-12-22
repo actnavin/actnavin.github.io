@@ -27,7 +27,7 @@ Cloud service providers and managed service providers who resell or manage publi
 
 I joined as a Senior Software Engineer, designing scalable REST APIs and backend services for high-volume enterprise workloads and automating infrastructure provisioning with AWS CloudFormation. I've since grown into Lead Software Engineer, where I now lead a team of 5+ engineers delivering this platform to 10,000+ enterprise users.
 
-The biggest structural change I've driven is a monolith-to-microservices migration — reducing technical debt and improving scalability on a codebase that has to keep running reliably for paying enterprise customers while it's being re-architected underneath them. Alongside that, I've improved deployment frequency from bi-weekly to weekly releases through CI/CD work, cut response times by roughly 30% through caching and [database query tuning](/blog/n-plus-one-queries-in-rails.html), and maintained 99.9%+ uptime through more resilient architecture and better monitoring.
+The biggest structural change I've driven is a monolith-to-microservices migration — reducing technical debt and improving scalability on a codebase that has to keep running reliably for paying enterprise customers while it's being re-architected underneath them. Alongside that, I've improved deployment frequency from bi-weekly to weekly releases through CI/CD work, cut response times by roughly 30% through caching and [database query tuning](/blog/n-plus-one-queries-in-rails/), and maintained 99.9%+ uptime through more resilient architecture and better monitoring.
 
 ## The leadership side
 

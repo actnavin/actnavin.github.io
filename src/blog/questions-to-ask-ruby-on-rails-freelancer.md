@@ -81,7 +81,7 @@ related:
 
 > **How to use this list:** don't run all twelve as a rigid script — pick 4–5 that match your actual concerns (usually 2 technical, 2 process, 1 ownership) and let the conversation breathe. The goal is specific stories, not a quiz.
 
-Once you've screened with these, the next step — for a contract engagement — is a small paid trial task before committing to a larger scope, covered in [our full hiring guide](/blog/how-to-hire-a-ruby-on-rails-developer.html). For a full-time role, the equivalent is a focused take-home or paid trial day. And if you're sanity-checking a quote or offer, cross-check it against [typical Rails developer compensation](/blog/ruby-on-rails-freelancer-rates.html).
+Once you've screened with these, the next step — for a contract engagement — is a small paid trial task before committing to a larger scope, covered in [our full hiring guide](/blog/how-to-hire-a-ruby-on-rails-developer/). For a full-time role, the equivalent is a focused take-home or paid trial day. And if you're sanity-checking a quote or offer, cross-check it against [typical Rails developer compensation](/blog/ruby-on-rails-freelancer-rates/).
 
 <div class="cta-box">
   <p>Happy to answer any of these twelve myself. <em>Ask away before you decide.</em></p>
