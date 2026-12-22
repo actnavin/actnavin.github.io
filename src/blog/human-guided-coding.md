@@ -14,6 +14,8 @@ faq:
   - q: "How do you stop an AI coding agent from introducing inconsistent patterns?"
     a: "Give it the same context a new team member would need: shared instruction files in the repo (architecture notes, coding standards, testing conventions) and explicit direction to find and follow existing implementations rather than inventing new abstractions. Review for pattern consistency during the review phase, not just correctness."
 related:
+  - slug: guardrails-for-ai-coding-agents
+    label: "Guardrails for AI coding agents: a practical checklist"
   - slug: how-to-hire-a-ruby-on-rails-developer
     label: "How to hire a Ruby on Rails developer"
 ---
