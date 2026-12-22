@@ -3,8 +3,9 @@ title: "You Call It AI-Assisted Coding, I Call It Human-Guided Coding"
 eyebrow: "Engineering Practice"
 dek: "Why the future of software engineering isn't about AI writing more code, but humans making better engineering decisions."
 description: "A practical framework for AI-assisted development: humans lead planning and review, AI leads implementation — and why the ownership split matters more than the tooling."
-date: 2026-12-22
+date: 2026-08-15
 readTime: "9 min read"
+image: "/assets/img/og/human-guided-coding.png"
 faq:
   - q: "What is human-guided coding?"
     a: "Human-guided coding is a way of structuring AI-assisted development so that humans own the decisions that are hardest to reverse — what to build, why, and whether the result is actually correct — while AI handles the bulk of implementation: generating code, tests, and documentation inside boundaries a human has already set."
@@ -97,7 +98,7 @@ AI can review code, catch bugs, and suggest improvements. But AI reviewing AI-ge
 - **Business correctness** — Does it actually solve the original problem? Are edge cases handled?
 - **Architectural consistency** — Does it fit the existing architecture, or quietly duplicate something that already exists?
 - **Code quality** — Readable, efficient queries, consistent error handling, no unnecessary dependencies.
-- **Security and performance** — Correct authorization, no exposed data, no N+1 queries or injection risk.
+- **Security and performance** — Correct authorization, no exposed data, no [N+1 queries](/blog/n-plus-one-queries-in-rails.html) or injection risk.
 - **Testing** — Do the tests validate real behavior and catch regressions, or just pad a coverage number?
 
 AI still belongs in this phase — as an *additional* reviewer checking a diff against project guidelines, flagging duplication, missing tests, or obvious security issues. One practice worth adopting: ask it to review a diff without touching any files, so review stays independent from implementation. But final approval is a human call.
@@ -124,6 +125,8 @@ AI participates in all three phases — but ownership shifts. Humans guide the s
 We're moving toward a world where writing code is less of a bottleneck. That doesn't make engineering less important — if anything, it makes it more important. When AI can generate hundreds of lines in minutes, knowing *what* should be built, what shouldn't, and whether the result is actually good matters more than ever.
 
 The shift is from being primarily code writers to being better problem solvers, architects, reviewers, and decision-makers. Let AI handle the repetitive implementation work. Let humans own the thinking, direction, and quality.
+
+It's also exactly the judgment worth screening for when you're hiring. Several of the [questions worth asking a Rails developer](/blog/questions-to-ask-ruby-on-rails-freelancer.html) before you bring them on are really testing this — not syntax recall, but whether they'd plan, delegate, and review the way this post describes.
 
 Don't just adopt AI-assisted coding. Build a culture of human-guided development. AI may own the keyboard — humans must own the engineering decisions.
 
