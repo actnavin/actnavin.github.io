@@ -357,6 +357,22 @@ h1 .stroke { -webkit-text-stroke: 1.5px var(--ink); color: transparent; display:
 .prose pre { background: var(--ink); color: #e8e3d8; padding: 20px; border-radius: 4px; overflow-x: auto; margin: 24px 0; }
 .prose pre code { background: none; padding: 0; }
 
+/* ── process/flow diagrams embedded in post body (markup, not images — stays crisp + accessible) ── */
+.prose figure { margin: 36px 0 40px; }
+.prose figcaption { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; color: var(--light); text-align: center; margin-top: 14px; }
+.flow-diagram { display: flex; align-items: stretch; margin: 0; list-style: none; padding: 0; }
+.flow-step { flex: 1 1 0; background: var(--card); border: 1px solid var(--border); border-top: 3px solid var(--amber); padding: 22px 20px; }
+.flow-step--human { border-top-color: var(--annotation); }
+.flow-step__badge { font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; padding: 3px 9px; border-radius: 2px; display: inline-block; border: 1px solid var(--amber); color: var(--amber); }
+.flow-step--human .flow-step__badge { border-color: var(--annotation); color: var(--annotation); }
+.flow-step h4 { font-family: var(--serif); font-size: 20px; font-weight: 700; margin: 12px 0 8px; color: var(--ink); letter-spacing: -.3px; }
+.flow-step p { font-family: var(--sans); font-size: 13px; color: var(--mid); margin: 0; line-height: 1.6; }
+.flow-arrow { flex: 0 0 auto; width: 40px; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 18px; color: var(--light); }
+@media (max-width: 640px) {
+  .flow-diagram { flex-direction: column; }
+  .flow-arrow { width: auto; height: 28px; transform: rotate(90deg); }
+}
+
 .cta-box { border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); padding: 28px 0; margin: 40px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
 .cta-box p { font-family: var(--serif); font-size: 18px; color: var(--ink); }
 .cta-box p em { color: var(--amber); font-style: italic; }
